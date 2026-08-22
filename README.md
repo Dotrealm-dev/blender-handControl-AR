@@ -1,3 +1,13 @@
+
+
+
+
+https://github.com/user-attachments/assets/c8c07bc1-d7ca-4d13-bb51-197fed512bf3
+
+
+
+
+
 # ESP32-CAM Or pHone // Hand Tracking → Blender Camera Control
 
 ควบคุมกล้อง viewport ใน Blender ด้วยท่ามือ ผ่านภาพจาก ESP32-CAM
